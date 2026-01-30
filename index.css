@@ -1,0 +1,98 @@
+:root {
+    --primary: #FFD700; /* Jaune Zémidjan */
+    --secondary: #2E7D32; /* Vert succès */
+    --dark: #1a1a1a;
+    --light: #f4f4f4;
+    --danger: #d32f2f;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Poppins', sans-serif; }
+
+body { background-color: #f0f0f0; display: flex; justify-content: center; }
+
+.app-container {
+    width: 100%;
+    max-width: 450px; /* Taille smartphone */
+    min-height: 100vh;
+    background: white;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+
+header {
+    background: var(--dark);
+    color: var(--primary);
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#main-logo { width: 40px; height: 40px; border-radius: 50%; border: 2px solid var(--primary); }
+
+.logo-area { display: flex; align-items: center; gap: 10px; }
+
+.balance-card {
+    background: linear-gradient(135deg, var(--secondary), #1b5e20);
+    color: white;
+    margin: 20px;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.balance-card h2 { font-size: 2.5rem; margin: 10px 0; }
+
+.actions { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; padding: 0 20px; }
+
+.btn {
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.deposit { background: var(--primary); color: var(--dark); }
+.withdraw { background: var(--dark); color: white; }
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    padding: 25px 20px;
+}
+
+.service-item { text-align: center; font-size: 0.8rem; }
+.service-item span {
+    display: block;
+    font-size: 1.5rem;
+    background: #f9f9f9;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 5px;
+}
+
+.history { padding: 20px; }
+.history h3 { margin-bottom: 15px; border-bottom: 2px solid var(--primary); display: inline-block; }
+
+#transaction-list { list-style: none; }
+.transaction-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 0;
+    border-bottom: 1px solid #eee;
+    font-size: 0.9rem;
+}
+
+.type-depot { color: var(--secondary); font-weight: bold; }
+.type-retrait { color: var(--danger); font-weight: bold; }
+
+.clear-btn {
+    margin-top: 15px;
+    background: none;
+    border: none;
+    color: #999;
+    font-size: 0.7rem;
+    text-decoration: underline;
+}

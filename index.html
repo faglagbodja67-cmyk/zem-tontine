@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZEM-TONTINE | Épargne Solidaire</title>
+    <link rel="stylesheet" href="index.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="app-container">
+        <header>
+            <div class="logo-area">
+                <img src="LOGOESSAI.jpeg" alt="Logo ZEM" id="main-logo" onerror="this.src='https://cdn-icons-png.flaticon.com/512/717/717498.png'">
+                <h1>ZEM-TONTINE</h1>
+            </div>
+            <button id="profile-btn">👤</button>
+        </header>
+
+        <section class="balance-card">
+            <p>Mon Épargne Totale</p>
+            <h2 id="balance">0 FCFA</h2>
+            <small>Frais de retrait : 1%</small>
+        </section>
+
+        <section class="actions">
+            <button class="btn deposit" onclick="showPrompt('Dépôt')">➕ Cotiser</button>
+            <button class="btn withdraw" onclick="showPrompt('Retrait')">💸 Retrait</button>
+        </section>
+
+        <nav class="services-grid">
+            <div class="service-item"><span>🏍️</span><p>Moto</p></div>
+            <div class="service-item"><span>🛡️</span><p>Assurance</p></div>
+            <div class="service-item"><span>🔧</span><p>Entretien</p></div>
+            <div class="service-item"><span>💰</span><p>Crédit</p></div>
+        </nav>
+
+        <section class="history">
+            <h3>Dernières Activités</h3>
+            <ul id="transaction-list">
+                </ul>
+            <button onclick="clearHistory()" class="clear-btn">Effacer l'historique</button>
+        </section>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
